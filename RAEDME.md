@@ -12,6 +12,9 @@ docker-compose up -d
 aws --endpoint-url=http://localhost:4566 s3 ls
 aws --endpoint-url=http://localhost:4566 dynamodb list-tables
 
+docker-compose down
+docker-compose down -v
+
 # Unable to locate credentials. You can configure credentials by running "aws login".
 aws configure
 
